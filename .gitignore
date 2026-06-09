@@ -1,0 +1,11 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.vscode/
+*.pyc
+*.pkl
+*.joblib
+.DS_Store
+.env
+# If you want to keep datasets private, uncomment the following line
+# titanic/
